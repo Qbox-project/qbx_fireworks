@@ -1,5 +1,7 @@
 {
     "placing": "Placement du feu d'artifice...",
     "need_lighter": "Vous avez besoin d'un briquet pour utiliser ceci...",
-    "canceled": "Annulé..."
+    "canceled": "Annulé...",
+    "start_show_desc": "Lancer un spectacle",
+    "start_show_param_hint": "Lieu du spectacle"
 }

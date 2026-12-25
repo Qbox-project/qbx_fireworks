@@ -1,5 +1,7 @@
 {
     "placing": "Pokládání ohňostroje...",
-    "need_lighter": "You need a lighter in order to use this...",
-    "canceled": "Zrušeno..."
+    "need_lighter": "K použití potřebujete zapalovač...",
+    "canceled": "Zrušeno...",
+    "start_show_desc": "Spustit ohňostroj",
+    "start_show_param_hint": "Místo konání ohňostroje"
 }
