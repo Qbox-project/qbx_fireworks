@@ -1,5 +1,7 @@
 {
     "placing": "Placér fyrværkeri...",
     "need_lighter": "Du skal bruge en ligther for at antænde...",
-    "canceled": "Afbrudt..."
+    "canceled": "Afbrudt...",
+    "start_show_desc": "Start et show",
+    "start_show_param_hint": "Stedet for showet"
 }

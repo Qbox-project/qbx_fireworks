@@ -1,5 +1,7 @@
 {
     "placing": "Colocando fogos de artifício...",
     "need_lighter": "Você precisa de um isqueiro para usar isso...",
-    "canceled": "Cancelado..."
+    "canceled": "Cancelado...",
+    "start_show_desc": "Iniciar um show",
+    "start_show_param_hint": "Local do show"
 }
